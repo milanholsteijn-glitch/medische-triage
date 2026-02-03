@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medische Informatie</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    .card {
+      max-width: 420px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      padding: 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 22px;
+      text-align: center;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 6px;
+      border-bottom: 1px solid #e0e0e0;
+      font-size: 15px;
+    }
+    th {
+      color: #555;
+      width: 45%;
+    }
+    .alert {
+      margin-top: 20px;
+      padding: 12px;
+      background: #ffe9e9;
+      color: #b00020;
+      border-radius: 8px;
+      font-weight: 600;
+      text-align: center;
+    }
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: #777;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Medische informatie</h1>
+
+    <table>
+      <tr><th>Naam</th><td>Sophie de Vries</td></tr>
+      <tr><th>Geboortedatum</th><td>12-03-1987</td></tr>
+      <tr><th>Bloedgroep</th><td>O+</td></tr>
+      <tr><th>Telefoonnummer</th><td>+31 6 1234 5678</td></tr>
+      <tr><th>Allergieën</th><td>Penicilline</td></tr>
+      <tr><th>Medicatie</th><td>Metformine, Vitamine D</td></tr>
+    </table>
+
+    <div class="alert">⚠️ Allergie aanwezig</div>
+
+    <div class="footer">
+      Demo-pagina • Fictieve gegevens
+    </div>
+  </div>
+</body>
+</html>
